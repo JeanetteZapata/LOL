@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  background-image: url('../IMAGES/FONDO.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+.team {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.champ-card {
+  width: 200px;
+  height: 450px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  border: 2px solid #333;
+  position: relative;
+  overflow: hidden;
+}
+
+.champ-card.bot {
+  border-color: #a89807;
+}
+
+.champ-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.summoner {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #FFD700;
+  margin-bottom: 20px;
+}
+
+.champ-name {
+  font-size: 1rem;
+  color: #fff;
+}
+
+.champ-card {
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.champ-card:hover {
+  box-shadow: 0 0 20px 5px #FFD700;
+  transform: scale(1.03);
+}
+
+.icon-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.champ-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #FFD700;
+  transition: transform 0.3s ease;
+}
+
+.champ-icon:hover {
+  transform: scale(1.1);
+}
